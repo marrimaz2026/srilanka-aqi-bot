@@ -1,9 +1,9 @@
 {
   "cities": {
     "Colombo": {
-      "level": "Good",
-      "aqi": 42,
-      "updated_at": "2026-11-29T00:00+05:30"
+      "level": "Moderate",
+      "aqi": 63,
+      "updated_at": "2026-11-29T06:04+05:30"
     }
   },
   "daily": {
