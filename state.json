@@ -1,9 +1,9 @@
 {
   "cities": {
     "Colombo": {
-      "level": "Unhealthy for Sensitive Groups",
-      "aqi": 147,
-      "updated_at": "2026-11-30T01:11+05:30"
+      "level": "Moderate",
+      "aqi": 94,
+      "updated_at": "2026-11-30T13:58+05:30"
     }
   },
   "daily": {
