@@ -1,3 +1,5 @@
+> ⚠️ **This bot is stopped.** It was made only for testing and learning, so the hourly workflow has been switched off. It no longer posts air quality updates.
+
 # 🇱🇰 Sri Lanka Air Quality Bot (serious alerts, 100% free)
 
 An X (Twitter) bot that checks the **US AQI** for Colombo every hour (more cities can be switched on in `aqi_bot.py`) using the
